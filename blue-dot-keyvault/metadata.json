@@ -1,0 +1,5 @@
+{
+  "name": "Blue Dot KeyVault",
+  "description": "A secure, project-based API key wallet for developers and small businesses. Organize credentials by project and export .env files with one click.",
+  "requestFramePermissions": []
+}

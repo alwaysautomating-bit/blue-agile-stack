@@ -1,0 +1,7 @@
+{
+  "name": "Blue Dot Standup",
+  "description": "A minimalist agile tool for focused daily standups, featuring a visual 5-minute countdown, automated pacing alerts, and grounded team insights powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
